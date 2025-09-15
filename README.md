@@ -1,1 +1,1 @@
-# DevOpsClassLab1
+IMC Software Development Project
